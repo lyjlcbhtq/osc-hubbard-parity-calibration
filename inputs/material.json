@@ -1,0 +1,22 @@
+{
+  "osc_id": "OSC-01614",
+  "material_id": "2BrGaY-1",
+  "c2db_uid": "2BrGaY-1",
+  "formula": "Br2Ga2Y2",
+  "family": "discovery",
+  "weight_class": "light",
+  "sc_relevance": "",
+  "status": "ok",
+  "t_ev": "0.24084",
+  "U_ev": "1.92672",
+  "U_over_t": "8.0",
+  "ef_scf_ev": "-0.5985",
+  "n_band": "0.0819",
+  "delta_hole": "",
+  "solver_delta": "0.9444",
+  "nef": "0.23325",
+  "nef_method": "gaussian_dos_scf_mesh",
+  "A_dwave": "0.00283",
+  "runtime_s": "",
+  "ph_mapped": ""
+}
